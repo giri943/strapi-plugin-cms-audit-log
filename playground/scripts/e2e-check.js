@@ -27,7 +27,6 @@ Object.assign(process.env, {
   DATABASE_FILENAME: DB,
   AUDIT_DISABLE_RATE_LIMIT: 'true',
   STRAPI_TELEMETRY_DISABLED: 'true',
-  STRAPI_DISABLE_UPDATE_NOTIFICATION: 'true',
   STRAPI_LOG_LEVEL: 'warn',
 });
 

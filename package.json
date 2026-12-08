@@ -1,6 +1,6 @@
 {
   "name": "strapi-plugin-cms-audit-log",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Strapi 5 audit log plugin: track who changed what, with field-level before/after diffs, an activity dashboard, CSV export and signed entries.",
   "license": "MIT",
   "author": "Girish Soman (https://github.com/giri943)",
@@ -84,12 +84,12 @@
     "csv-stringify": "^6.9.0"
   },
   "devDependencies": {
-    "@strapi/design-system": "^2.2.4",
-    "@strapi/icons": "^2.2.4",
+    "@strapi/design-system": "^2.5.0",
+    "@strapi/icons": "^2.5.0",
     "@strapi/sdk-plugin": "^6.1.1",
-    "@strapi/strapi": "^5.59.0",
-    "@strapi/typescript-utils": "^5.59.0",
-    "@strapi/utils": "^5.59.0",
+    "@strapi/strapi": "^5.65.0",
+    "@strapi/typescript-utils": "^5.65.0",
+    "@strapi/utils": "^5.65.0",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "prettier": "^3.8.2",

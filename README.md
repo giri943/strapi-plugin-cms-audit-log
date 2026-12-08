@@ -11,7 +11,7 @@ Know who changed what in your CMS, and when. An audit trail and activity log for
 
 This plugin records every change made in Strapi, from a typo fixed in a page title to a new API token, and shows it in a dashboard you can filter, search and export. Each entry says exactly what changed, not just that something did.
 
-Works with Strapi 5 (tested on 5.0, 5.42 and 5.61). Strapi 4 is not supported.
+Works with Strapi 5 (tested on 5.0, 5.42, 5.61 and 5.65). Strapi 4 is not supported.
 
 <p align="center">
   <a href="https://github.com/giri943/strapi-plugin-cms-audit-log/blob/main/assets/video/audit-log-light.mp4">
@@ -48,6 +48,8 @@ Every entry also records who did it (admin, API token, website user or system), 
 
 ```bash
 npm install strapi-plugin-cms-audit-log
+# or
+yarn add strapi-plugin-cms-audit-log
 ```
 
 Enable it in `config/plugins.ts`:
@@ -74,6 +76,9 @@ Then rebuild the admin panel and restart Strapi:
 ```bash
 npm run build
 npm run develop
+# or
+yarn build
+yarn develop
 ```
 
 **Audit Log** now appears in the sidebar. The plugin adds one table, `cms_audit_logs`, and never touches your content tables.

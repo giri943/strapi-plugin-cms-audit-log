@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.6
+
+- Tested end to end on Strapi 5.65, the latest release: all 115 checks pass, with no code changes needed.
+- README: yarn commands alongside the npm ones.
+- Development: built and tested against Strapi 5.65; CI now runs on Node 22 and 24, since Strapi 5.61 and later need Node 22 or newer.
+
 ## 1.0.5
 
 - README: the demo now plays on its own, on both npm and GitHub, as a looping animated image. Click it for the full video.

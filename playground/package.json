@@ -10,13 +10,13 @@
     "build": "strapi build"
   },
   "dependencies": {
-    "@strapi/plugin-users-permissions": "^5.59.0",
-    "@strapi/strapi": "^5.59.0",
-    "better-sqlite3": "11.3.0",
+    "@strapi/plugin-users-permissions": "^5.65.0",
+    "@strapi/strapi": "^5.65.0",
+    "better-sqlite3": "12.11.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.30.3",
-    "strapi-plugin-cms-audit-log": "file:C:/Users/USER/AppData/Local/Temp/strapi-plugin-cms-audit-log-packs/strapi-plugin-cms-audit-log-0.1.0-20261106062236.tgz",
+    "strapi-plugin-cms-audit-log": "file:C:/Users/USER/AppData/Local/Temp/strapi-plugin-cms-audit-log-packs/strapi-plugin-cms-audit-log-1.0.5-20261208120402.tgz",
     "styled-components": "^6.4.0"
   },
   "engines": {
